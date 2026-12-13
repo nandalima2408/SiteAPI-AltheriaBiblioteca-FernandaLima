@@ -9,7 +9,7 @@ body{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, cursive;
 
 }
-/*cabeçalho*/
+
 .topo{
     background-color: rgb(10, 38, 39);
     width: 100%;
@@ -22,7 +22,7 @@ body{
 }
 .menu{
 
-    gap:30px;
+    gap:60px;
 }
 .topo h1{
     color:rgb(160, 160, 89);
