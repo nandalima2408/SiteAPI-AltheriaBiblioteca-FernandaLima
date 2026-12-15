@@ -1,6 +1,6 @@
 *{
     margin:0px;
-    padding: 0px;
+
     max-width: 100%;
 }
 
@@ -9,63 +9,124 @@ body{
     color:rgb(255, 244, 194);
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, cursive;
    width: 100%;
+   font-size: 15px;
 
 }
 .cabecalho{
-    
     background-color: rgb(10, 38, 39);
     width: 100%;
-    height: 140px;
-  border-bottom: 3px solid #C2A15D;
-   
-}
-.cabecalho .titulo{
-    color:#C2A15D;
-    font-size: 25px;
-    display: flex;
+    min-height: 170px;
+    position: relative;
+     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
-    justify-content: center;
-    font-family: "Cinzel Decorative", serif;
-  top:15px;
-}
-.cabecalho .menu {
-    display:flex;
-    flex-direction:row;
-    align-items: end;
-    justify-content: end;
-    margin-right: 100px; 
-    gap:20px;  
-    
-}
-.menu a{
-    color: #C2A15D;
-   text-decoration: none;
+    border-bottom: 2px solid #d4af65;
+ 
+   
 }
 .cabecalho .logo {
    margin-left: 200px;
    display: flex;
    align-items: center;
    justify-content: center;
-   margin-top: 0px;
-   width: 150px;
-   height:30px;
+   z-index: 2;
+
 
 }
-.cabecalho .flor1{
-   position: absolute;
-   top:0px;
-   left:0px;
-   width: 400px;
-   pointer-events: none;
+.cabecalho .logo img{
+    display: block;
+    width: 500px;
+    height: 170px;
+    object-fit: contain;
+}
+.cabecalho .titulo{
+   display: flex;
+   flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:8px;
+  z-index: 2;
+
+}
+.cabecalho .titulo h1{
+     color:#e2bd74;
+     font-size: 35px;
+     font-family: "Cinzel Decorative", serif;
+   
+}
+.cabecalho .titulo .subtitulo {
+    font-family: "Cinzel Decorative", serif;
+    color: #C2A15D;
+    font-size:15px;
+    letter-spacing: 5px;
+
+}
+.busca{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.busca input{
+    width: 450px;
+    padding:9px 15px;
+    border-radius: 20px;
+    background-color: white;
+    outline: none;
+    border: 2px solid #C2A15D;
+    z-index: 3;
     
 }
-.cabecalho .flor2{
-    position: absolute;
-   top:0px;
-   right:0px;
-   width: 400px;
- pointer-events: none;
+.busca i{
+    position:absolute;
+    left: 400px;
+    color:#9c8049;
+    font-size: 18px;
+    cursor:pointer;
+    z-index:3;
+}
+.cabecalho .menu {
+  
+    display:flex;
+    align-items: center;
+    justify-content: center;
+     gap:25px;
+ 
+   
+    
+}
+.cabecalho .menu a{
+     background-color: #093238;
+     border-radius:10px;
+     padding: 5px 10px;
+    color: #ddb76a;
+   text-decoration: none;
+   
+   
 }
 .cabecalho .menu a:hover{
-    color:#A85B57;
+    background-color:#183d42;
+    color:#ebd0a8;
+    
+
+}
+
+.cabecalho .flor1{
+   position: absolute;
+top: 0;
+left:0;
+width: 500px;
+  height: 170px;
+  
+   pointer-events: none;
+   
+}
+.cabecalho .flor2{
+   position: absolute;
+top: 0;
+right:0;
+width: 500px;
+  height: 170px;
+  
+   pointer-events: none;
+   
 }
