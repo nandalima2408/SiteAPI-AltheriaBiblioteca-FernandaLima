@@ -346,8 +346,9 @@ background-image: url('imagens/fundo-explorar.png');
     .cabecalho {
         display: flex;
         flex-direction: column;
-        padding: 20px 10px;
-        gap: 10px;
+        min-height: auto;
+        padding: 25px 10px;
+        gap: 15px;
     }
 
     .cabecalho .logo {
@@ -355,58 +356,66 @@ background-image: url('imagens/fundo-explorar.png');
     }
 
     .cabecalho .logo img {
-        width: 180px;
+        width: 150px;
         height: 100px;
     }
 
-    .cabecalho .titulo h1 {
-        font-size: 30px;
-    }
-
-    .cabecalho .titulo .subtitulo {
-        font-size: 12px;
-        margin-top: 5px;
-        letter-spacing: 3px;
-    }
-
-    .cabecalho .titulo .slogan {
-        font-size: 19px;
+    .cabecalho .titulo {
+        width: 100%;
         text-align: center;
     }
 
+    .cabecalho .titulo h1 {
+        font-size: 27px;
+    }
+
+    .cabecalho .titulo .subtitulo {
+        font-size: 11px;
+        letter-spacing: 3px;
+        margin-top: 5px;
+    }
+
+    .cabecalho .titulo .slogan {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
     .cabecalho .menu {
+        display: flex;
         flex-wrap: wrap;
+        justify-content: center;
         gap: 8px;
-        margin: 10px 0;
+        margin: 5px 0;
     }
 
     .cabecalho .menu a {
-        font-size: 12px;
-        padding: 6px 8px;
+        font-size: 11px;
+        padding: 7px 9px;
     }
 
     .cabecalho .flor1,
     .cabecalho .flor2 {
-        width: 110px;
-        height: 100px;
+        width: 90px;
+        height: 90px;
     }
 
     .inicio {
+        min-height: 450px;
         height: auto;
-        min-height: 400px;
         background-position: center;
     }
 
     .inicio-conteudo {
-        padding: 40px 20px;
+        padding: 45px 20px;
+        text-align: center;
     }
 
     .inicio-conteudo h2 {
-        font-size: 25px;
+        font-size: 23px;
     }
 
     .inicio-conteudo .p1 {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .inicio-conteudo .p2 {
@@ -414,24 +423,27 @@ background-image: url('imagens/fundo-explorar.png');
     }
 
     .botao-principal {
-        padding: 9px 18px;
         font-size: 13px;
+        padding: 9px 18px;
     }
 
     .explorar,
     .sobre,
     .lista-leitura {
-        padding: 40px 15px;
+        padding: 35px 15px;
     }
 
     .explorar h2,
     .sobre h2,
     .lista-leitura h2 {
-        font-size: 24px;
+        font-size: 22px;
     }
 
-    .sobre p {
-        font-size: 15px;
+    .explorar p,
+    .sobre p,
+    .lista-leitura p {
+        font-size: 14px;
+        line-height: 1.7;
     }
 
     .pesquisa {
@@ -444,12 +456,12 @@ background-image: url('imagens/fundo-explorar.png');
     .pesquisa input,
     .pesquisa button {
         width: 100%;
-        max-width: 300px;
+        max-width: 280px;
     }
 
     .resultados-livros {
         grid-template-columns: 1fr;
-        gap: 15px;
+        padding: 0 10px;
     }
 
     .livro {
@@ -457,13 +469,12 @@ background-image: url('imagens/fundo-explorar.png');
     }
 
     .livro img {
-        max-width: 100%;
+        width: 120px;
+        height: 175px;
     }
 
-    .botao-detalhes,
-    .botao-salvar {
-        font-size: 12px;
-        padding: 8px 10px;
+    .livro button {
+        max-width: 100%;
     }
 
     .rodape {
@@ -471,6 +482,10 @@ background-image: url('imagens/fundo-explorar.png');
     }
 
     .rodape h2 {
-        font-size: 22px;
+        font-size: 20px;
+    }
+
+    .rodape p {
+        font-size: 13px;
     }
 }
